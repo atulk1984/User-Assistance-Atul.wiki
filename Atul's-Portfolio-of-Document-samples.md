@@ -7,4 +7,4 @@ Here is my documentation.
 |Atul|Manju|Soham|
 |A|B|C|
 
-https://github.com/atulk1984/User-Assistance-Atul/blob/main/coconut-tree-on-keitahi-beach-john-w-banagan.jpg
+![Beach side Coconut Tree](https://github.com/atulk1984/User-Assistance-Atul/blob/main/coconut-tree-on-keitahi-beach-john-w-banagan.jpg)
